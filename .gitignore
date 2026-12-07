@@ -1,0 +1,19 @@
+﻿# Maven & Java build outputs
+target/
+*.jar
+*.war
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+out/
+
+# React / Vite build & dependencies
+cricketiq-ui/node_modules/
+cricketiq-ui/dist/
+.vite/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
