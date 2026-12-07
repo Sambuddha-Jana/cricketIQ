@@ -11,10 +11,10 @@ import com.fasterxml.jackson.databind.JsonNode;
 @Service
 public class CricketApiService {
 
-    @Value("${cricket.api.key}")
+    @Value("${cricket.api.key:}")
     private String apiKey;
 
-    @Value("${cricket.api.url}")
+    @Value("${cricket.api.url:}")
     private String apiUrl;
 
     private final RestClient restClient;
